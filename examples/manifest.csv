@@ -1,0 +1,2 @@
+group_id,structure,scaffold,crm1_chain,cargo_chains,model_index,confidence_source
+example_single,example_model.pdb,3GJX,A,B,0,plddt_bfactor

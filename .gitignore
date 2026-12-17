@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+dist/
+results/
+.ipynb_checkpoints/
+
+tests/private_models/
+
+desktop.ini
+.DS_Store

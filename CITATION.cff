@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: Please cite the associated preprint when using this software.
+title: CRM1-NES Finder & Scorer
+type: software
+authors:
+- family-names: Kikani
+  given-names: Chintan
+  affiliation: Department of Biology, University of Kentucky
+version: 3.0.0-rc1.4-p0.1
+license: BSD-3-Clause
+repository-code: https://github.com/kikanilab1/CRM1-NES-Finder-Scorer-V1.0
+preferred-citation:
+  type: article
+  title: A Deep-Learning Atlas of XPO1-Mediated Nuclear Export at Proteome Scale
+  authors:
+  - family-names: Dhungel
+    given-names: S.
+  - family-names: de Zoysa
+    given-names: S.
+  - family-names: Burns
+    given-names: D.
+  - family-names: McGregor
+    given-names: L.
+  - family-names: Pushpabai
+    given-names: R. R.
+  - family-names: Alam
+    given-names: R.
+  - family-names: Arain
+    given-names: D.
+  - family-names: Bhaskar
+    given-names: V.
+  - family-names: Jeong
+    given-names: J.
+  - family-names: Kikani
+    given-names: A.
+  - family-names: Kolli
+    given-names: E.
+  - family-names: Mardini
+    given-names: Z.
+  - family-names: Parasramka
+    given-names: A.
+  - family-names: Potterton
+    given-names: E.
+  - family-names: Thomas
+    given-names: S.
+  - family-names: Kikani
+    given-names: C. K.
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.03.25.713363
