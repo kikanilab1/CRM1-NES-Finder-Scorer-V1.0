@@ -4,6 +4,8 @@
 
 **Engine 3.0.0-rc1.4-manuscript-p0.1 · scoring schema 2.6 · classification schema 2.7.6-rc1.4-p0.1**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25316492.svg)](https://doi.org/10.5281/zenodo.25316492)
+
 Identify, score, classify and visualize nuclear export signals (NESs) in existing CRM1 (XPO1)–cargo structures. This repository contains the manuscript engine, reference mmCIF structures, and interfaces for Google Colab and local execution. It does not predict structures or calculate iPSAE, pTM or ipTM; available AF3 pTM and ipTM values are displayed as metadata only. CPU execution is sufficient.
 
 ## Quick start
@@ -62,6 +64,12 @@ The engine, P0 module, pocket and groove renderers, and reference files are pinn
 If you use this software in research, please cite the following article (or its final published version) and state the software version used:
 
 Dhungel S, de Zoysa S, Burns D, McGregor L, Pushpabai RR, Alam R, Arain D, Bhaskar V, Jeong J, Kikani A, Kolli E, Mardini Z, Parasramka A, Potterton E, Thomas S, Kikani CK. A Deep-Learning Atlas of XPO1-Mediated Nuclear Export at Proteome Scale. *bioRxiv* (2026). doi: [10.64898/2026.03.25.713363](https://doi.org/10.64898/2026.03.25.713363)
+
+To cite the software itself:
+
+Kikani C. CRM1-NES Finder & Scorer (V1.0). Zenodo (2026). doi: [10.5281/zenodo.25316493](https://doi.org/10.5281/zenodo.25316493)
+
+This DOI identifies V1.0 exactly. To refer to all versions, use [10.5281/zenodo.25316492](https://doi.org/10.5281/zenodo.25316492), which always resolves to the latest release.
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 

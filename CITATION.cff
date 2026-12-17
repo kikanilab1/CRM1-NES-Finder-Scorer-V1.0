@@ -6,7 +6,16 @@ authors:
 - family-names: Kikani
   given-names: Chintan
   affiliation: Department of Biology, University of Kentucky
-version: 3.0.0-rc1.4-p0.1
+version: 1.0.0
+date-released: 2026-12-17
+doi: 10.5281/zenodo.25316492
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.25316492
+  description: All versions (resolves to the latest release)
+- type: doi
+  value: 10.5281/zenodo.25316493
+  description: Version 1.0.0
 license: BSD-3-Clause
 repository-code: https://github.com/kikanilab1/CRM1-NES-Finder-Scorer-V1.0
 preferred-citation:
